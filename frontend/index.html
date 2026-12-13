@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pelacak Tugas Kuliah</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Pelacak Tugas Kuliah</h1>
+  <p>Catat tugas dan deadline supaya tidak ada yang kelewat.</p>
+
+  <h2 id="judul-form">Tambah Tugas</h2>
+  <form id="form-tugas">
+    <label for="judul">Judul tugas</label>
+    <input type="text" id="judul">
+    <p class="error" id="error-judul"></p>
+
+    <label for="matkul">Mata kuliah</label>
+    <select id="matkul">
+      <option value="">-- Pilih mata kuliah --</option>
+    </select>
+    <p class="error" id="error-matkul"></p>
+
+    <label for="deadline">Deadline</label>
+    <input type="date" id="deadline">
+    <p class="error" id="error-deadline"></p>
+
+    <label for="catatan">Catatan (boleh kosong)</label>
+    <textarea id="catatan" rows="2"></textarea>
+
+    <button type="submit" id="tombol-simpan">Simpan</button>
+    <button type="button" id="tombol-batal" hidden>Batal</button>
+  </form>
+
+  <p id="status"></p>
+
+  <h2>Daftar Tugas</h2>
+  <p id="statistik"></p>
+
+  <label for="filter">Tampilkan:</label>
+  <select id="filter">
+    <option value="semua">Semua tugas</option>
+    <option value="belum">Belum selesai</option>
+    <option value="selesai">Sudah selesai</option>
+  </select>
+
+  <ul id="daftar-tugas"></ul>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

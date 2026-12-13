@@ -1,0 +1,30 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+// Category = Mata Kuliah (sisi "1")
+model Category {
+  id        Int      @id @default(autoincrement())
+  name      String   @unique @db.VarChar(100)
+  lecturer  String?  @db.VarChar(100)
+  createdAt DateTime @default(now())
+  items     Item[]
+}
+
+// Item = Tugas (sisi "N"): satu mata kuliah punya banyak tugas
+model Item {
+  id         Int      @id @default(autoincrement())
+  title      String   @db.VarChar(150)
+  deadline   DateTime
+  note       String?  @db.Text
+  done       Boolean  @default(false)
+  categoryId Int
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+}

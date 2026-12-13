@@ -1,0 +1,25 @@
+{
+  "name": "tpm-be-miniproject2",
+  "version": "1.0.0",
+  "description": "REST API Pelacak Tugas Kuliah (Express, MySQL, Prisma 7)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "tsx server.js",
+    "dev": "tsx watch server.js",
+    "seed": "tsx prisma/seed.js",
+    "generate": "prisma generate",
+    "migrate": "prisma migrate dev"
+  },
+  "dependencies": {
+    "@prisma/adapter-mariadb": "^7.0.0",
+    "@prisma/client": "^7.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "prisma": "^7.0.0",
+    "tsx": "^4.19.0"
+  }
+}
