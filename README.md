@@ -3,7 +3,9 @@
 REST API dengan Express.js, MySQL (MAMP), dan Prisma ORM 7. Frontend Mini Project 1 sekarang membaca dan menyimpan data ke database lewat `fetch()`.
 
 ## Tema
-Category = **mata kuliah**, Item = **tugas**. Satu mata kuliah punya banyak tugas (relasi 1-to-N).
+Category = **mata kuliah**, 
+Item = **tugas**. 
+Satu mata kuliah punya banyak tugas (relasi 1-to-N).
 
 ## Cara menjalankan
 Prasyarat: Node.js 20.19 atau lebih baru, dan MAMP.
@@ -17,7 +19,6 @@ Prasyarat: Node.js 20.19 atau lebih baru, dan MAMP.
 7. `npm run dev` (server di http://localhost:3000)
 8. Buka `frontend/index.html` dengan Live Server
 
-Catatan: Prisma 7 menghasilkan client berbentuk TypeScript, jadi server dijalankan dengan `tsx` (sudah ada di devDependencies).
 
 ## Endpoint
 | Method | URL | Fungsi |
@@ -35,8 +36,8 @@ Catatan: Prisma 7 menghasilkan client berbentuk TypeScript, jadi server dijalank
 
 Body tugas: `{ "title": "...", "deadline": "2026-12-31", "categoryId": 1, "note": "...", "done": false }`
 
-Jawaban sukses: `{ "success": true, "message": "...", "data": ... }`
-Jawaban error: `{ "success": false, "message": "..." }`
+Jawaban sukses bentuknya: `{ "success": true, "message": "...", "data": ... }`
+Jawaban error bentuknya: `{ "success": false, "message": "..." }`
 
 ## Pengujian
 Import `postman_collection.json` ke Postman, lalu jalankan semua request (ada tes positif dan negatif).
